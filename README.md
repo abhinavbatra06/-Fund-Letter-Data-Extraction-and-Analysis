@@ -1,4 +1,4 @@
-# Fund-Letter-Data-Extraction-and-Analysis
+# Fund Letter Data Extraction and Analysis
 
 This project automates the ingestion, processing, and analysis of investor letters from Cedar Creek Partners LLC spanning Q1-2022 to Q3-2025.
 The core of the project is a Python notebook that uses Large Language Models (LLMs) for intelligent data extraction and integrates market data from external APIs to create a consolidated, structured dataset for downstream analysis.
